@@ -14,6 +14,4 @@ I write down the reasoning behind what I build, dead ends included, in [the note
 
 You can find me on [Twitter](https://twitter.com/ramank775) and [LinkedIn](https://www.linkedin.com/in/ramank775/). Pronouns: he/him.
 
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=ramank775&show_icons=true)
-
 ![](https://visitor-badge.one9x.com/badge?page_id=ramank775.ramank775)
