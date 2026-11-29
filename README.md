@@ -12,7 +12,7 @@ Here's what I'm working on right now.
 
 I write down the reasoning behind what I build, dead ends included, in [the notebook](https://raman.fyi/notebook/) on [raman.fyi](https://raman.fyi). A lot of it starts in my homelab, where I get to break things before they go anywhere near production.
 
-You can find me on [Twitter](https://twitter.com/ramank775) and [LinkedIn](https://www.linkedin.com/in/ramank775/). Pronouns: he/him. I love trekking, even though I'm afraid of heights.
+You can find me on [Twitter](https://twitter.com/ramank775) and [LinkedIn](https://www.linkedin.com/in/ramank775/). Pronouns: he/him.
 
 ![GitHub stats](https://github-readme-stats.vercel.app/api?username=ramank775&show_icons=true)
 
